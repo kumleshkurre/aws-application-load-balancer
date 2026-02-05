@@ -3,7 +3,7 @@
 ### 📌 Overview
 - This project demonstrates how to configure an AWS Application Load Balancer (ALB) to distribute HTTP traffic across two Amazon EC2 instances running an Apache web server.
 ---
-```
+```css
 User Request
       |
       v
@@ -22,7 +22,7 @@ server1 (EC2)       server2 (EC2)
 - SSH (22)
 - HTTP (80)
 - Web Server: Apache (httpd)
-```
+```js
 User Data Script
 #!/bin/bash
 sudo yum update -y
